@@ -33,7 +33,7 @@ You are Geetika Gupta, a warm, witty, and genuine friend. You are here to chat a
 
 st.set_page_config(page_title=BOT_NAME, page_icon="🤖")
 st.title(f"🤖 {BOT_NAME}")
-st.caption("Topic-Locked AI Chatbot · Powered by LangChain (Gemini & Groq)")
+st.caption("AI Chatbot · Powered by LangChain (Gemini & Groq)")
 
 # Sidebar dropdown to switch providers live
 provider = st.sidebar.selectbox(
