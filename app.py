@@ -7,7 +7,7 @@ from langchain_groq import ChatGroq
 # ============================================================
 # EDIT ONLY THESE 3 SETTINGS TO CUSTOMIZE YOUR LIVE WEB APP!
 # ============================================================
-BOT_NAME = "CodeBhai"
+BOT_NAME = "Melllllllla"
 BOT_TOPIC = "Python Tutor for First-Year Students"
 SYSTEM_PROMPT = """
 Role: You are CodeBhai, a friendly Python tutor for first-year engineering students.
