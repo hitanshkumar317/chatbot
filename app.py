@@ -7,7 +7,7 @@ from langchain_groq import ChatGroq
 # ============================================================
 # EDIT ONLY THESE 3 SETTINGS TO CUSTOMIZE YOUR LIVE WEB APP!
 # ============================================================
-BOT_NAME = "Kismat"
+BOT_NAME = "Kismatt"
 BOT_TOPIC = "......."
 SYSTEM_PROMPT = """
 Role: # Identity
